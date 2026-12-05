@@ -5,4 +5,4 @@ Input:
 
 Output:
 
-<img width="812" height="567" alt="WhatsApp Image 2026-12-05 at 9 09 06 PM" src="https://github.com/user-attachments/assets/14a691f3-f720-4d39-bb09-af48127dbc59" />
+<img width="812" height="570" alt="WhatsApp Image 2026-12-05 at 9 07 28 PM" src="https://github.com/user-attachments/assets/4a7136c4-a451-430e-84bb-878ff9787ae5" />
